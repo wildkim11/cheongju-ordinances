@@ -1,11 +1,13 @@
 {
- "checkedAt": "2026-12-06T12:17:25+09:00",
+ "checkedAt": "2026-12-07T11:57:41+09:00",
  "mode": "incremental",
  "listed": 761,
  "new": [],
  "changed": [],
  "absent": [],
- "errors": [],
+ "errors": [
+  "장애인차별금지 및 권리구제 등에 관한 법률 시행령: 요청 실패: lawSearch.do (<urlopen error [Errno -3] Temporary failure in name resolution>)"
+ ],
  "laws_missing": [
   "지방공무원법 시행령",
   "지방공무원법 시행규칙",
